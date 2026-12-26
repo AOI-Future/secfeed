@@ -238,7 +238,7 @@ _STRONG = {
 }
 
 _CONTEXTUAL = {
-    "TH-02": [r"privilege escalation", r"arbitrary (?:command|code) execution", r"rce\b"],
+    "TH-02": [r"privilege escalation", r"arbitrary (?:command|code) execution", r"\brce\b"],
     "TH-05": [r"token theft", r"credential (?:theft|stuffing|leak)", r"impersonation"],
     "TH-07": [r"supply[- ]chain", r"typosquat", r"malicious packages?", r"dependency confusion"],
     "TH-08": [r"exfiltrat", r"data leak", r"secrets? (?:leak|expos)"],
