@@ -240,7 +240,10 @@ _STRONG = {
 _CONTEXTUAL = {
     "TH-02": [r"privilege escalation", r"arbitrary (?:command|code) execution", r"\brce\b"],
     "TH-05": [r"token theft", r"credential (?:theft|stuffing|leak)", r"impersonation"],
-    "TH-07": [r"supply[- ]chain", r"typosquat", r"malicious packages?", r"dependency confusion"],
+    "TH-07": [r"supply[- ]chain", r"typosquat", r"malicious packages?", r"dependency confusion",
+              r"pwn requests?\b", r"poisoned pipeline execution",
+              r"(?:malicious|attacker(?:'s|-controlled)?) code.{0,80}\bpull[- ]requests?",
+              r"\bpull[- ]requests?.{0,80}(?:malicious|attacker(?:'s|-controlled)?) code"],
     "TH-08": [r"exfiltrat", r"data leak", r"secrets? (?:leak|expos)"],
     "TH-09": [r"sandbox escape", r"detection (?:bypass|evasion)", r"log (?:tampering|evasion)"],
     "TH-10": [r"phishing[- ]as[- ]a[- ]service", r"fraud automation"],
